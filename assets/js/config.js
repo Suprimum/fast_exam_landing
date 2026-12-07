@@ -3,7 +3,7 @@
   Replace these values with your real production links before publishing.
 */
 window.FAST_EXAM_CONFIG = {
-  webAppUrl: "https://app.fastexamegnerator.com",
+  webAppUrl: "https://app.fastexamgenerator.com",
   androidDownloadUrl: "https://YOUR-ANDROID-APK-OR-PLAY-STORE-URL",
   supportEmail: "YOUR-SUPPORT-EMAIL"
 };
